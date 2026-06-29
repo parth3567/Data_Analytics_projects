@@ -1,0 +1,58 @@
+# ===========================
+# Data Analytics Projects
+# .gitignore
+# ===========================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Virtual Environment ---
+venv/
+env/
+.env
+.venv/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Power BI (keep .pbix, ignore temp) ---
+*.pbit
+*.pbix.tmp
+
+# --- Data (uncomment if datasets are too large for git) ---
+# *.csv
+# *.xlsx
+# *.json
+# data/raw/
+# data/processed/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Secrets ---
+config/secrets.json
+*.env
+.env.local
